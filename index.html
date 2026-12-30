@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Extra Special Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <div class="boot" id="boot" aria-hidden="true">
+    <div class="boot-lock">
+      <img class="boot-mark" src="assets/mark.png" alt="">
+      <span class="boot-rule"></span>
+      <span class="boot-words"><b>EXTRA</b><b>SPECIAL</b><b>STUDIO</b></span>
+    </div>
+  </div>
+  <div class="wipe" id="wipe" aria-hidden="true"></div>
+  <p class="mock-note">Local mock. The live site is unchanged.</p>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#home" aria-label="Extra Special Studio, home">
+        <img src="assets/mark.png" alt="">
+        <span>Extra <em>Special</em> Studio</span>
+      </a>
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" aria-label="Main">
+        <a href="#mods">Mods</a>
+        <a href="#music">Music</a>
+        <a href="#shop">Shop</a>
+        <a href="#developers">Developers</a>
+        <a href="#studio">Studio</a>
+        <a href="#help">Help</a>
+        <a class="nav-discord" href="https://discord.gg/dhnAuhNMQH">Discord</a>
+      </nav>
+    </div>
+    <div class="spectrum" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </header>
+  <main id="main">
+    <section data-page="home">
+      <div class="hero">
+        <div class="hero-photo" id="heroPhoto">
+          <img src="assets/shots/listener.jpg" alt="The Listener standing in a grassy Minecraft field">
+        </div>
+        <div class="wrap hero-copy">
+          <p class="kicker reveal">Extra Special Studio</p>
+          <h1 class="reveal">Independent development across games, mods, modpacks, music and technology.</h1>
+          <p class="lede reveal">Minecraft mods and modpacks are one pillar. Music sits beside them. Software is how we reuse what we build.</p>
+          <div class="acts reveal">
+            <a class="btn" href="#mods">Browse the mods</a>
+            <a class="btn blue" href="https://youtu.be/a8XrjZXm2S0">Watch the Dead Air trailer</a>
+          </div>
+        </div>
+        <div class="signal" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
+      </div>
+
+      <section class="band">
+        <div class="wrap">
+          <p class="kicker blue">Start here</p>
+          <h2>Two crafts, side by side</h2>
+          <div class="crafts">
+            <a class="craft" href="#mod-dead-air">
+              <img src="assets/shots/listener.jpg" alt="">
+              <div>
+                <span>Minecraft</span>
+                <h3>Dead Air</h3>
+                <p>Radio survival. Something on the frequency is listening too.</p>
+              </div>
+            </a>
+            <a class="craft craft-shift" href="#mod-horticulture">
+              <img src="assets/shots/horticulture-mini-primes.jpg" alt="">
+              <div>
+                <span>Dragonwilds</span>
+                <h3>Skills of Ashenfall</h3>
+                <p>Historian and Horticulture. Study the valley, then graft what you grew.</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="band band-rail">
+        <div class="wrap">
+          <p class="kicker">On the air</p>
+          <h2>Seven stations for Dead Air</h2>
+          <p class="lede">Each station is its own pack. Drag the rail, or use the arrows.</p>
+          <div class="rail" data-rail></div>
+        </div>
+      </section>
+
+      <section class="band">
+        <div class="wrap split-head">
+          <div>
+            <p class="kicker">The stack</p>
+            <h2>Built so the next mod can reuse it</h2>
+            <p class="lede">ESL and ESC are the base. The hub sits on top. ESN carries multiplayer.</p>
+          </div>
+          <a class="btn ghost" href="#developers">See the stack</a>
+        </div>
+        <div class="wrap spine" id="homeSpine"></div>
+      </section>
+
+      <section class="band call">
+        <div class="wrap">
+          <div>
+            <h2>Help is on the Discord</h2>
+            <p>Mod help, pack chat, and release news.</p>
+          </div>
+          <a class="btn ghost" href="https://discord.gg/dhnAuhNMQH">Join the Discord</a>
+        </div>
+      </section>
+
+      <section class="band paper">
+        <div class="wrap">
+          <p class="kicker">Latest</p>
+          <h2>What shipped</h2>
+          <ul class="news" id="homeNews"></ul>
+        </div>
+      </section>
+    </section>
+
+    <section data-page="mods" hidden>
+      <div class="band pagehead">
+        <div class="wrap">
+          <p class="kicker">Catalogue</p>
+          <h1>Mods</h1>
+          <p class="lede">Minecraft, RuneScape: Dragonwilds, and the two studio modpacks. Radio Towers is listed because Dead Air uses it.</p>
+          <div class="tools">
+            <div class="chips" id="chips"></div>
+            <input id="find" type="search" placeholder="Search by name" aria-label="Search mods by name">
+          </div>
+          <div class="grid" id="grid"></div>
+          <p class="empty" id="empty" hidden>Nothing matches that.</p>
+          <div class="packs" id="packs"></div>
+        </div>
+      </div>
+    </section>
+
+    <section data-page="mod" hidden>
+      <div class="band" id="modView"></div>
+    </section>
+
+    <section data-page="music" hidden>
+      <div class="band pagehead">
+        <div class="wrap">
+          <p class="kicker">Music</p>
+          <h1>Stations, then silence</h1>
+          <p class="lede">Dead Air stations each ship as their own pack. Parallel Horizons is the studio music project. No album or single is listed yet.</p>
+          <div class="rail" data-rail></div>
+        </div>
+      </div>
+    </section>
+
+    <section data-page="shop" hidden>
+      <div class="band pagehead">
+        <div class="wrap">
+          <p class="kicker">Shop</p>
+          <h1>Prints and goods, printed to order</h1>
+          <p class="lede">Payment stays on the Shopify store. Browse by the same rails the live shop uses.</p>
+          <div class="acts">
+            <a class="btn" href="https://ga0jn9-gj.myshopify.com/">Open the store</a>
+            <a class="btn ghost" href="https://extraspecialstudio.co.uk/shop">Current shop page</a>
+          </div>
+          <div class="rails">
+            <a href="https://extraspecialstudio.co.uk/shop/prints"><b>Prints</b><span>Art, paper, textiles, desk, and small goods.</span></a>
+            <a href="https://extraspecialstudio.co.uk/shop/phone-cases"><b>Phone cases</b><span>MagSafe tough cases, ten themes.</span></a>
+            <a href="https://extraspecialstudio.co.uk/shop/finds"><b>Main Store</b><span>Physical picks, fulfilled to order.</span></a>
+            <a href="https://extraspecialstudio.co.uk/shop/clothing"><b>Clothing</b><span>Wear from the studio shop.</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section data-page="developers" hidden>
+      <div class="band pagehead">
+        <div class="wrap">
+          <p class="kicker">Developers</p>
+          <h1>The Extra Special stack</h1>
+          <p class="lede">Shared code under the mods. Other developers can use it too. Source lives on GitHub.</p>
+          <div class="spine" id="devSpine"></div>
+          <div class="soft">
+            <img src="assets/software/est-logo.png" alt="Extra Special Tracker">
+            <div>
+              <h2>Extra Special Tracker</h2>
+              <p class="lede">A free desktop app for CurseForge and Modrinth downloads, GitHub issues, and the Modrinth inbox. Tokens stay on your computer.</p>
+              <a class="btn" href="https://github.com/ESS-Extra-Special-Studio/est/releases">Download EST</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section data-page="studio" hidden>
+      <div class="band pagehead">
+        <div class="wrap studio-lock">
+          <img src="assets/lockup.png" alt="Extra Special Studio">
+          <div>
+            <p class="kicker">Studio</p>
+            <h1>One studio, several crafts</h1>
+            <p class="lede">We ship Extra Special Minecraft mods from the Extra Special Studio GitHub organisation, and modpacks on CurseForge. Extra Special Web and Extra Special Tracker are software. Radio Towers is a companion to Dead Air, not an Extra Special Studio mod. No game is listed publicly yet.</p>
+            <div class="acts">
+              <a class="btn" href="https://github.com/ESS-Extra-Special-Studio">GitHub</a>
+              <a class="btn ghost" href="https://discord.gg/dhnAuhNMQH">Discord</a>
+            </div>
+          </div>
+        </div>
+        <div class="wrap paper" style="padding: 2rem; border-radius: 24px;">
+          <h2>2026, from the studio news</h2>
+          <ol class="time">
+            <li><time>20 August</time><span>ESL, ESC, and ESH are named as the shipped hub layers.</span></li>
+            <li><time>24 August</time><span>extraspecialstudio.co.uk goes live, and the GitHub organisation is the source.</span></li>
+            <li><time>27 August</time><span>The public Discord opens, and Extra Special Tracker is announced.</span></li>
+            <li><time>15 September</time><span>The studio shop opens with prints and goods, printed to order.</span></li>
+            <li><time>7 October</time><span>Historian and Horticulture ship for Dragonwilds.</span></li>
+            <li><time>24 October</time><span>Dead Air 3.0 adds the Listener, survivors, and Emergency Broadcasts.</span></li>
+            <li><time>1 December</time><span>Dead Air 3.0.6 is the latest listed release.</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section data-page="help" hidden>
+      <div class="band pagehead">
+        <div class="wrap">
+          <p class="kicker">Help</p>
+          <h1>Ask where the work happens</h1>
+          <p class="lede">Help, bugs, and shop questions already have a place.</p>
+          <ul class="help">
+            <li><a href="https://discord.gg/dhnAuhNMQH">Discord</a><span>Setup questions, modpack help, and release news.</span></li>
+            <li><a href="https://github.com/ESS-Extra-Special-Studio">GitHub</a><span>Open an issue on the mod’s own page, with the crash log.</span></li>
+            <li><a href="#shop">Shop</a><span>Prints and goods are paid for on the Shopify store.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <a class="brand" href="#home"><img src="assets/mark.png" alt=""><span>Extra Special Studio</span></a>
+      <div class="foot-links">
+        <a href="#studio">Studio</a>
+        <a href="#help">Help</a>
+        <a href="https://extraspecialstudio.co.uk/privacy">Privacy</a>
+        <a href="https://github.com/ESS-Extra-Special-Studio">GitHub</a>
+        <a href="https://discord.gg/dhnAuhNMQH">Discord</a>
+      </div>
+    </div>
+    <p class="wrap fine">Dragonwilds mods are fan-made and not affiliated with Jagex Ltd. RuneScape and RuneScape: Dragonwilds are trademarks of Jagex Ltd.</p>
+    <p class="wrap fine">Local preview. The current site is <a href="https://extraspecialstudio.co.uk">extraspecialstudio.co.uk</a>.</p>
+  </footer>
+  <script src="data.js"></script>
+  <script src="site.js"></script>
+</body>
+</html>
